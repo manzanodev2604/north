@@ -3,7 +3,7 @@
   "short_name": "North",
   "description": "Qué ponerse y qué comer cada día.",
   "lang": "es",
-  "start_url": "./#hoy",
+  "start_url": "./#ropa",
   "scope": "./",
   "display": "standalone",
   "background_color": "#F2F2F0",
